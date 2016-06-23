@@ -3,7 +3,9 @@
 ##overview
 >URLエンコーディングされた糖鎖配列形式を変換し、ブラウザに出力するWebサービス
 >> *変換できる形式*
->>* GlycoCT, WURCS, Iupac, KCF,  
+>>* GlycoCT, WURCS, KCF
+>>* 変換先
+>>  GlycoCT, WURCS, KCF
 
 ##Input
 >* 入力時、①変換したい糖鎖配列　②欲しい形式の糖鎖配列　　を指定する。
