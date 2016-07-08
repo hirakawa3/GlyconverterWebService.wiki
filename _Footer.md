@@ -2,7 +2,7 @@
 
 ##overview
 >URLエンコーディングされた糖鎖配列形式を変換し、ブラウザに出力するWebサービス
->> *変換できる形式*
+>> *変換できる形式
 >>* GlycoCT, WURCS, KCF
 >>* 変換先
 >>  GlycoCT, WURCS, KCF
