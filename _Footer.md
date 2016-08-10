@@ -2,17 +2,13 @@
 
 ##overview
 >URLエンコーディングされた糖鎖配列形式を変換し、ブラウザに出力するWebサービス
->> *変換できる形式*
->>* GlycoCT, WURCS, KCF
->>* 変換先
->>  GlycoCT, WURCS, KCF
+>> *利用可能な変換経路*
+>>* GlycoCTtoWURCS WURCStoIUPAc
 
 ##Input
->* 入力時、①変換したい糖鎖配列　②欲しい形式の糖鎖配列　④入力形式➂出力文書形式　を指定する。
->* 変換したい糖鎖配列は、URLエンコーディングされたGlycoCT、WURCS、IUPACあるいはKCFの配列を入力する。
->* 欲しい形式は、GlycoCT、WURCS、IupacあるいはKCFで指定する。
->* 入力書式の例（WURCS -> KCF)
->* `http://glyconvert.com/WURCS%3d2%2e0%2f2%2c2%2c1%2f%5bha122h%2d2b_2%2d5%5d%5ba2122h%2d1a_1%2d5%5d%2f1%2d2%2fa2%2db1/KCF`
+>* 入力時、①変換したい糖鎖配列(fromseq)　②入力形式(fromseqformat)　④出力形式(toseqformat) ➂出力文書形式(type)　を指定する。
+>* fromseqとtoseqformatはすべて大文字
+>* 入力書式の例（WURCS -> IUPAC)
+>* `http://192.168.11.5:8082/convert?fromseq=WURCS%3d2%2e0%2f2%2c2%2c1%2f%5bha122h-2b_2-5%5d%5ba2122h-1a_1-5%5d%2f1-2%2fa2-b1&toseqformat=IUPAC&fromseqformat=WURCS&type=text
+`
 
-##Output
->入力で指定した出力形式の変換結果が出力される。（出力）
