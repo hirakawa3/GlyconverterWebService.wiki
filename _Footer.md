@@ -5,7 +5,7 @@
 >> *利用可能な変換経路*
 >>* GlycoCTtoWURCS WURCStoIUPAc
 
-##Input
+##Parameter
 >* 入力時、①変換したい糖鎖配列(fromseq)　②入力形式(fromseqformat)　④出力形式(toseqformat) ➂出力文書形式(type)　を指定する。
 >* fromseqとtoseqformatは大文字
 >* 入力書式の例（WURCS -> IUPAC)
