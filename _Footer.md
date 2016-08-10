@@ -1,7 +1,7 @@
 #GlyConvert Webservice wiki
 
 ##overview
->URLエンコーディングされた糖鎖配列形式を変換し、ブラウザに出力するWebサービス
+>URLエンコーディングされた糖鎖配列形式を変換し、ブラウザに出力するWebサービス(現在は非公開）
 >> *利用可能な変換経路*
 >>* GlycoCTtoWURCS WURCStoIUPAc
 
